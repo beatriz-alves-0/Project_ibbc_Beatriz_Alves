@@ -45,11 +45,7 @@ You need to make sure that you all of these tools are installed in an environmen
 
 #### Check the Names and Location of Raw Data Files
 
-Before running the second script, the raw data in which you want to perform the quality control and trimming on should be moved to the directory `01_raw_data`. This can be done by modifying and using the following command in the terminal, for example:
-
-``` bash
-rsync [path]/*.fastq.gz Project_ibbc_Beatriz_Alves/01_raw_data/
-```
+Before running the second script, the raw data in which you want to perform the quality control and trimming on should be moved to the directory `01_raw_data`. This can be done by changing the variable **path_to_raw_data** (line 11).
 
 It is also very important that all file names follow this convention:
 
