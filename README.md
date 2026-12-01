@@ -1,25 +1,6 @@
----
-title: "README - IBBC Scripts"
-subtitle: "Beatriz Alves"
-date: "2026-12-02"
-format:
-  html:
-    embed-resources: true
-    toc: true
-    toc-location: left
-    toc-depth: 3
-    number-sections: false
-    code-fold: true
-    theme: cosmo
-execute:
-  echo: true
-  eval: false
-  warning: false
-  message: false
-editor: 
-  markdown: 
-    wrap: 72
----
+# Scripts for IBBC
+Beatriz Alves
+2026-12-02
 
 ## Introduction
 
