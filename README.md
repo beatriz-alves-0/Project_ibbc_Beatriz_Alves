@@ -24,7 +24,7 @@ The first script (`script1_BA.sh`) creates a the project directory and all of th
 To run the first script while also creating a log file (`execution.log`) where all proceedings will be recorded, the following command can be used:
 
 ``` bash
-bash script1_BA.sh 2>&1 | tee -a execution.log
+script -q -a -c "bash script1_BA.sh" execution.log
 ```
 
 After running the first script, the directory `[working_directory]/[project]` will be created (`/home/fc68166/project=Project_ibbc_Beatriz_Alves`, if the names of the variables were not changed).
@@ -62,7 +62,7 @@ After making sure that all of these requirements are met, you can run the second
 This command runs the second script and appends to the log file the next proceedings:
 
 ``` bash
-bash script2_BA.sh 2>&1 | tee -a execution.log
+script -q -a -c "bash script2_BA.sh" execution.log
 ```
 
 #### PE or SE
@@ -129,6 +129,8 @@ Automatically, the program will start running fastQC only on the newly trimmed s
 Again, this is the point where you can check the new reports again in the directories that are indicated and decide if the data needs to be trimmed again or not. The program will loop itself until you answer **NO** to the question "Proceed with the trimming? (YES or NO)".
 
 ## Clarifications
+
+- If you want to run the scripts again, for instance, to trim the samples with a different trimming tool, you should change the variable **project** on the first (`script1_BA.sh`) and second scripts (`script2_BA.sh`) to a different project name, and run them again. Otherwise, the files from the first time you ran the second script will be overwritten.
 
 - Since the user can choose to use one trimming tool or the other, the directories in which the trimmed data is stored are created while the script is running and not in the beginning. The folders `03_trimmed_data/01_trimmomatic` contain data trimmed with Trimmomatic, while the folders `03_trimmed_data/02_fastp` contain data trimmed with FastP.
 
