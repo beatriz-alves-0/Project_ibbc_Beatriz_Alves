@@ -45,7 +45,7 @@ You need to make sure that you all of these tools are installed in an environmen
 
 #### Check the Names and Location of Raw Data Files
 
-Before running the second script, the raw data in which you want to perform the quality control and trimming on should be moved to the directory `01_raw_data`. This can be done by changing the variable **path_to_raw_data** (line 11).
+Before running the second script, the raw data in which you want to perform the quality control and trimming on should be moved to the directory `01_raw_data`.
 
 It is also very important that all file names follow this convention:
 
